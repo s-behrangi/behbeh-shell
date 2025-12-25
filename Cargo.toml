@@ -1,0 +1,9 @@
+[package]
+name = "behbeh-shell"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+crossterm = "0.29.0"
+is_executable = "1.0.5"
+trie-rs = "0.4.2"
